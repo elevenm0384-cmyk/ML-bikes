@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 模型产物（由步骤 ③ 生成，整合前不入库）
+models/*.pkl
+models/*.joblib
+
+# 提交文件（由步骤 ④ 生成，整合前不入库）
+submission/submission.csv
