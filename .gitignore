@@ -24,3 +24,6 @@ models/*.joblib
 
 # 提交文件（由步骤 ④ 生成，整合前不入库）
 submission/submission.csv
+
+# Feature engineering intermediate outputs
+feature/*.csv
