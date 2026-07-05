@@ -1,0 +1,3 @@
+model,val_mse,transform
+LinearRegression,22503.392578125,log1p
+LightGBM,4280.417417601809,log1p
